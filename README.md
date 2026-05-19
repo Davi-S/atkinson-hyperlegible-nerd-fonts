@@ -1,4 +1,4 @@
-These are my "legacy" self patched Atkinson fonts. It works fine and is here as
-an backup after I started to use my new otf-atkinson-hyperlegible-next-nerd-git
-package.
+These are my "legacy" self-patched Atkinson fonts. I could not patch the new
+versions again to be like this one. So I'm saving this here to continue using.
+See the AUR `otf-atkinson-hyperlegible-nerd` for getting these easily.
 
